@@ -1,0 +1,32 @@
+.banner {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+/* Item principal */
+.banner__item {
+  background-color: #fff;
+  border-radius: 6px;
+  padding: 16px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.banner__imagem-fake {
+  width: 100%;
+  height: 160px;
+  border-radius: 4px;
+  background: linear-gradient(135deg, #ff9800, #f44336);
+  margin-bottom: 12px;
+}
+
+.banner__texto h2 {
+  margin-bottom: 8px;
+}
+
+/* Em telas maiores: 2 colunas (principal + secundário) */
+@media (min-width: 768px) {
+  .banner {
+    grid-template-columns: 2fr 1fr;
+  }
+}

@@ -1,0 +1,16 @@
+.site-header {
+  padding: 24px 16px;
+  text-align: center;
+  background: #111;
+  color: #fff;
+}
+
+.site-header h1 {
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+
+.site-header p {
+  font-size: 1rem;
+  opacity: 0.8;
+}
