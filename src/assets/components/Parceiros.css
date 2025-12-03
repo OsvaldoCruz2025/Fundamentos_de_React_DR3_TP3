@@ -1,32 +1,63 @@
-.parceiros {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 16px;
+.parceiros-grid {
+  display: flex;
+  flex-direction: row;
+  justify-content: center; /* centraliza tudo */
   align-items: center;
-  justify-items: center;
-  margin-top: 8px;
+  gap: 20px;
+
+  flex-wrap: nowrap; /* 🔥 NÃO DEIXA QUEBRAR LINHA */
+  overflow: hidden; /* 🔥 TIRA A BARRA DE ROLAGEM */
+  padding: 20px 0;
 }
 
-.parceiros__item {
+.parceiro-card {
+  width: 160px; /* 🔥 DIMINUÍDO de ~240px para CABER TUDO */
+  height: 160px;
   background-color: #fff;
-  padding: 12px;
-  border-radius: 6px;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.parceiro-card:hover {
+  transform: scale(1.05);
+}
+
+.parceiro-card_logo-wrapper {
+  width: 120px;
+  height: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.parceiro-card_logo {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.parceiro-nome {
+  margin-top: 10px;
+  font-size: 1rem;
+  font-weight: 500;
   text-align: center;
-  width: 100%;
 }
 
-.parceiros__logo-fake {
-  width: 60px;
-  height: 60px;
-  margin: 0 auto 8px;
-  border-radius: 50%;
-  background: linear-gradient(135deg, #2196f3, #3f51b5);
+/* responsividade básica */
+@media (max-width: 768px) {
+  .parceiro-card {
+    flex: 1 1 calc(50% - 12px);
+    max-width: none;
+  }
 }
 
-/* Em telas maiores: 4 colunas */
-@media (min-width: 768px) {
-  .parceiros {
-    grid-template-columns: repeat(4, 1fr);
+@media (max-width: 480px) {
+  .parceiro-card {
+    flex: 1 1 100%;
   }
 }
