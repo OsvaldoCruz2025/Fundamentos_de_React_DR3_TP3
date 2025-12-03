@@ -1,16 +1,31 @@
+// src/assets/components/CardNoticia.jsx
 import "./CardNoticia.css";
 
-function CardNoticia({ titulo, descricao, data }) {
+function CardNoticia({ imagem, alt, categoria, titulo, resumo }) {
   return (
-    <article className="card-noticia">
-      <div className="card-noticia__conteudo">
-        {data && <span className="card-noticia__data">{data}</span>}
-        <h3 className="card-noticia__titulo">{titulo}</h3>
-        <p className="card-noticia__descricao">{descricao}</p>
-        <a href="#" className="card-noticia__link">
-          Ler mais
-        </a>
-      </div>
+    <article className="news-card">
+      <a href="#" className="news-card__link">
+        <figure className="news-card__figure">
+          <div className="news-card__image-wrapper">
+            <img
+              src={imagem}
+              alt={alt || titulo}
+              className="news-card__image"
+            />
+          </div>
+
+          <figcaption className="news-card__caption">
+            <span className="news-card__tag">{categoria}</span>
+
+            <div className="news-card__text">
+              <h3 className="news-card__title">{titulo}</h3>
+              <p className="news-card__resume">{resumo}</p>
+
+              <button className="news-card__button">Leia agora</button>
+            </div>
+          </figcaption>
+        </figure>
+      </a>
     </article>
   );
 }

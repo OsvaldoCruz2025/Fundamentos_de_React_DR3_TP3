@@ -1,32 +1,110 @@
-.banner {
+/* container geral do bloco de notícias */
+.news {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+/* cada linha (2 cards por linha no desktop) */
+.news__row {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 16px;
+  gap: 24px;
 }
 
-/* Item principal */
-.banner__item {
+.news__item {
   background-color: #fff;
-  border-radius: 6px;
+  border-radius: 8px;
   padding: 16px;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.banner__imagem-fake {
-  width: 100%;
-  height: 160px;
-  border-radius: 4px;
-  background: linear-gradient(135deg, #ff9800, #f44336);
+/* efeito que “aumenta” o card quando passa o mouse, igual TP2 */
+.news__item:hover {
+  transform: scale(1.02);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.15);
+}
+
+/* cabeçalho de cada bloco (título + link) */
+.news__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
   margin-bottom: 12px;
 }
 
-.banner__texto h2 {
-  margin-bottom: 8px;
+.news__title {
+  text-transform: uppercase;
+  font-size: 1.1rem;
+  font-weight: 600;
 }
 
-/* Em telas maiores: 2 colunas (principal + secundário) */
+.news__link {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: #e10600;
+}
+
+/* figura / banner com imagem */
+.news__banner {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+
+.news__figure {
+  position: relative;
+  margin: 0;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* imagem do card */
+.news__image {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  display: block;
+}
+
+/* legenda sobre a imagem */
+.news__caption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 16px;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.1));
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.news__tag {
+  display: inline-block;
+  background-color: #e10600;
+  padding: 4px 10px;
+  border-radius: 2px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.news__caption h3 {
+  font-size: 1rem;
+  margin-bottom: 4px;
+}
+
+.news__caption p {
+  font-size: 0.85rem;
+}
+
+/* RESPONSIVIDADE: 2 colunas no desktop */
 @media (min-width: 768px) {
-  .banner {
-    grid-template-columns: 2fr 1fr;
+  .news__row {
+    grid-template-columns: repeat(2, 1fr);
   }
 }

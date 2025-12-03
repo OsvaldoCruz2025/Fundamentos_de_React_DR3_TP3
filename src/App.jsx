@@ -1,51 +1,20 @@
-// import { useState } from 'react'
-// import reactLogo from './assets/react.svg'
-// import viteLogo from '/vite.svg'
-// import './App.css'
-
-// function App() {
-//   const [count, setCount] = useState(0)
-
-//   return (
-//     <>
-//       <div>
-//         <a href="https://vitejs.dev" target="_blank">
-//           <img src={viteLogo} className="logo" alt="Vite logo" />
-//         </a>
-//         <a href="https://react.dev" target="_blank">
-//           <img src={reactLogo} className="logo react" alt="React logo" />
-//         </a>
-//       </div>
-//       <h1>Vite + React</h1>
-//       <div className="card">
-//         <button onClick={() => setCount((count) => count + 1)}>
-//           count is {count}
-//         </button>
-//         <p>
-//           Edit <code>src/App.jsx</code> and save to test HMR
-//         </p>
-//       </div>
-//       <p className="read-the-docs">
-//         Click on the Vite and React logos to learn more
-//       </p>
-//     </>
-//   )
-// }
-
-// export default App
+// App.jsx
 import "./App.css";
 import Header from "./assets/components/Header.jsx";
-import Menu from "./assets/components/Menu.jsx";
 import Banner from "./assets/components/Banner.jsx";
 import CardNoticia from "./assets/components/CardNoticia.jsx";
 import Parceiros from "./assets/components/Parceiros.jsx";
 import Footer from "./assets/components/Footer.jsx";
 
+import imgFutebolFeminino from "./assets/img/futebolfeminino.jpg";
+import imgelenco from "./assets/img/elenco.jpg";
+import imgfutebolmasculino from "./assets/img/futebolmasculino.jpg";
+import imgsub20 from "./assets/img/sub20.jpg";
+
 function App() {
   return (
     <>
       <Header />
-      <Menu />
 
       <main className="container">
         {/* Banner com 2 itens */}
@@ -56,26 +25,38 @@ function App() {
         {/* Notícias */}
         <section className="row" id="noticias">
           <h2 className="secao-titulo">Últimas notícias</h2>
+
           <div className="grid-noticias">
             <CardNoticia
-              titulo="Notícia 1"
-              descricao="Descrição resumida da notícia 1."
-              data="01/01/2025"
+              imagem={imgFutebolFeminino}
+              alt="Time feminino do São Paulo comemorando"
+              categoria="Futebol feminino"
+              titulo="São Paulo  classifica às semifinais do Paulistão Feminino"
+              resumo="O São Paulo recebeu a Ferroviária neste domingo (16) e empatou em 1 a 1, no CFA de Cotia, pela 14ª e última rodada."
             />
+
             <CardNoticia
-              titulo="Notícia 2"
-              descricao="Descrição resumida da notícia 2."
-              data="02/01/2025"
+              imagem={imgelenco}
+              alt="São Paulo encara o Internacional na vila belmiro"
+              categoria="Campeonato Brasileiro"
+              titulo="Elenco se reapresenta e dá inicio aos trabalhos para duelo com o Internacional"
+              resumo="A equipe é superada por Bauru e encerra sua participação nos playoffs da competição após uma série emocionante."
             />
+
             <CardNoticia
-              titulo="Notícia 3"
-              descricao="Descrição resumida da notícia 3."
-              data="03/01/2025"
+              imagem={imgfutebolmasculino}
+              alt="Tricolor entra na reta final"
+              categoria="Futebol masculino"
+              titulo="Tricolor entra na reta final de preparação para o clássico"
+              resumo="Com cinco importantes retornos, o Tricolor finalizou a preparação para o duelo com o Internacional que será disputado nesta quarta-feira (3), às 20h, na Vila Belmiro - Brasileiro - 2025."
             />
+
             <CardNoticia
-              titulo="Notícia 4"
-              descricao="Descrição resumida da notícia 4."
-              data="04/01/2025"
+              imagem={imgsub20}
+              alt="Sub-20 encara o Atlético-MG"
+              categoria="SUB-20"
+              titulo="Sub-20 encara o Atlético-MG por lugar na final da Copa do Brasil"
+              resumo=" São Paulo enfrenta o Atlético-MG nesta quinta-feira (4), pelo jogo de volta da semifinal da Copa do Brasil Sub-20."
             />
           </div>
         </section>
@@ -84,6 +65,12 @@ function App() {
         <section className="row" id="parceiros">
           <h2 className="secao-titulo">Nossos parceiros</h2>
           <Parceiros />
+        </section>
+
+        {/* Contato só pra ter o alvo da âncora */}
+        <section className="row" id="contato">
+          <h2 className="secao-titulo">Contato</h2>
+          <p>Coloque aqui as informações de contato do site.</p>
         </section>
       </main>
 

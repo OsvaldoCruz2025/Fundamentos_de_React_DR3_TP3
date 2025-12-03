@@ -1,16 +1,226 @@
-.site-header {
-  padding: 24px 16px;
-  text-align: center;
-  background: #111;
+/* ============================
+   FAIXA VERMELHA DO TOPO
+===============================*/
+.header--red {
+  background-color: #e10600;
   color: #fff;
+  padding: 8px 0;
 }
 
-.site-header h1 {
-  font-size: 2rem;
+.header--red .contentr {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.links {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.links__texto {
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.links__group__logos_partners img {
+  height: 22px;
+}
+
+/* social icons */
+.social-links {
+  display: flex;
+  gap: 10px;
+  list-style: none;
+}
+
+.social-links__item a,
+.social-links a {
+  color: #fff;
+  font-size: 1rem;
+}
+
+/* desktop x mobile */
+.links--desktop {
+  display: none;
+}
+
+.links--mobile {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* ============================
+   LOGO (FAIXA BRANCA)
+===============================*/
+
+.header-white {
+  background-color: #fff;
+  padding: 30px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.header-white-inner {
+  text-align: center;
+}
+
+.logo__image {
+  height: 120px;
+  padding: 10px;
+  width: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+/* ============================
+   MENU (FAIXA PRETA)
+===============================*/
+
+.header--black {
+  background-color: #000;
+  color: #fff;
+  padding: 10px 0;
+}
+
+/* linha que contém o botão e o menu */
+.row-menu {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 16px;
+}
+
+/* botão hamburguer */
+.menu__button {
+  background: none;
+  border: none;
+  padding: 4px 12px;
+  cursor: pointer;
+}
+
+/* ícone hamburguer branco (3 tracinhos) */
+.menu__icon,
+.menu__icon::before,
+.menu__icon::after {
+  display: block;
+  width: 22px;
+  height: 3px;
+  background-color: #fff; /* >>> AQUI deixa branco <<< */
+  border-radius: 2px;
+  transition: all 0.2s ease;
+  content: "";
+}
+
+.menu__icon {
+  position: relative;
+}
+
+.menu__icon::before {
+  position: absolute;
+  top: -6px;
+}
+
+.menu__icon::after {
+  position: absolute;
+  top: 6px;
+}
+
+/* quando o menu está aberto, vira um X (opcional) */
+.menu__button--open .menu__icon {
+  background-color: transparent;
+}
+
+.menu__button--open .menu__icon::before {
+  top: 0;
+  transform: rotate(45deg);
+}
+
+.menu__button--open .menu__icon::after {
+  top: 0;
+  transform: rotate(-45deg);
+}
+
+/* nav do menu - dropdown no mobile */
+.menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background-color: #000;
+  padding: 20px 16px;
+  z-index: 10;
+}
+
+.menu--close {
+  display: none;
+}
+
+.menu--open {
+  display: block;
+}
+
+.menu__list {
+  list-style: none;
+  padding: 0;
+}
+
+.menu__item {
   margin-bottom: 8px;
 }
 
-.site-header p {
-  font-size: 1rem;
-  opacity: 0.8;
+.menu__item a {
+  color: #fff;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+}
+
+.menu__item--active > a {
+  font-weight: bold;
+}
+
+/* ============================
+   BREAKPOINTS
+===============================*/
+
+@media (min-width: 768px) {
+  /* faixa vermelha: mostra versão desktop */
+  .links--desktop {
+    display: flex;
+  }
+
+  .links--mobile {
+    display: none;
+  }
+
+  /* logo continua centralizada */
+  .header-white-inner {
+    text-align: center;
+  }
+
+  /* no desktop some o botão e o menu vira horizontal */
+  .menu__button {
+    display: none;
+  }
+
+  .menu {
+    position: static;
+    display: block !important;
+    padding: 0;
+  }
+
+  .menu__list {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+  }
+
+  .menu__item {
+    margin-bottom: 0;
+  }
 }
