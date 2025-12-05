@@ -3,14 +3,14 @@
   width: 100%;
 }
 
-/* link ocupando tudo */
+
 .news-card__link {
   display: block;
   text-decoration: none;
   color: inherit;
 }
 
-/* figura com sombra e borda arredondada */
+
 .news-card__figure {
   background-color: #000;
   border-radius: 12px;
@@ -22,18 +22,18 @@
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
-/* efeito de “crescer” o card todo */
+
 .news-card__figure:hover {
   transform: translateY(-4px);
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
 }
 
-/* wrapper da imagem para aplicar o zoom */
+
 .news-card__image-wrapper {
   overflow: hidden;
 }
 
-/* imagem */
+
 .news-card__image {
   width: 100%;
   height: 220px;
@@ -42,12 +42,12 @@
   transition: transform 0.25s ease;
 }
 
-/* zoom na imagem quando passa o mouse */
+
 .news-card__figure:hover .news-card__image {
   transform: scale(1.05);
 }
 
-/* área do texto (fundo preto igual TP2) */
+
 .news-card__caption {
   padding: 16px 20px 18px;
   color: #fff;
@@ -56,7 +56,6 @@
   gap: 12px;
 }
 
-/* tag/categoria (ex.: FUTEBOL FEMININO) */
 .news-card__tag {
   display: inline-block;
   font-size: 0.8rem;
@@ -68,21 +67,21 @@
   border-radius: 3px;
 }
 
-/* título da notícia */
+
 .news-card__title {
   font-size: 1.05rem;
   font-weight: 600;
   line-height: 1.4;
 }
 
-/* texto/resumo */
+
 .news-card__resume {
   font-size: 0.9rem;
   line-height: 1.5;
   color: #f1f1f1;
 }
 
-/* botão “Leia agora” */
+
 .news-card__button {
   margin-top: 8px;
   align-self: flex-start;
@@ -103,7 +102,7 @@
   transform: translateY(-1px);
 }
 
-/* GRID: 1 coluna no mobile, 2 no desktop (aqui garantimos de novo) */
+
 .grid-noticias {
   display: grid;
   grid-template-columns: 1fr;

@@ -1,10 +1,11 @@
-// App.jsx
+
 import "./App.css";
 import Header from "./assets/components/Header.jsx";
 import Banner from "./assets/components/Banner.jsx";
 import CardNoticia from "./assets/components/CardNoticia.jsx";
 import Parceiros from "./assets/components/Parceiros.jsx";
 import Footer from "./assets/components/Footer.jsx";
+import Contato from "./assets/components/Contato.jsx";
 
 import imgFutebolFeminino from "./assets/img/futebolfeminino.jpg";
 import imgelenco from "./assets/img/elenco.jpg";
@@ -67,10 +68,38 @@ function App() {
           <Parceiros />
         </section>
 
-        {/* Contato só pra ter o alvo da âncora */}
-        <section className="row" id="contato">
-          <h2 className="secao-titulo">Contato</h2>
-          <p>Coloque aqui as informações de contato do site.</p>
+        {/* Contato */}
+        <section className="contato-section" id="contato">
+          <span className="contato-label">CONTATO</span>
+          <h2 className="contato-titulo">ENTRE EM CONTATO</h2>
+
+          <form className="contato-form">
+            <div className="contato-inputs">
+              <label>
+                Nome:
+                <input type="text" placeholder="Seu nome" />
+              </label>
+
+              <label>
+                E-mail:
+                <input type="email" placeholder="seuemail@exemplo.com" />
+              </label>
+
+              <label>
+                Telefone:
+                <input type="text" placeholder="(11) 99999-9999" />
+              </label>
+            </div>
+
+            <label className="contato-mensagem">
+              Mensagem:
+              <textarea placeholder="Digite aqui a sua mensagem"></textarea>
+            </label>
+
+            <button type="submit" className="contato-btn">
+              ENVIAR
+            </button>
+          </form>
         </section>
       </main>
 

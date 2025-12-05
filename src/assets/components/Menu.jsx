@@ -11,7 +11,6 @@ function Menu() {
   return (
     <nav className="menu">
       <div className="menu__logo">
-        {/* Se quiser usar imagem, troque pelo <img src={...} /> */}
         <span>LOGO</span>
       </div>
 

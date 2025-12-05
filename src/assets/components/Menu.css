@@ -15,7 +15,7 @@
   letter-spacing: 1px;
 }
 
-/* Botão hamburger (mobile-first) */
+/* Botão hamburger */
 .menu__hamburger {
   background: none;
   border: none;
@@ -32,7 +32,6 @@
   border-radius: 4px;
 }
 
-/* Lista de links (mobile: escondida) */
 .menu__links {
   list-style: none;
   position: absolute;
@@ -60,7 +59,6 @@
   font-size: 0.95rem;
 }
 
-/* BREAKPOINT: a partir de 768px o menu vira horizontal e o hamburger some */
 @media (min-width: 768px) {
   .menu__hamburger {
     display: none;

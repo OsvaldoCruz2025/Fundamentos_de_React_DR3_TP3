@@ -1,4 +1,4 @@
-// src/assets/components/Parceiros.jsx
+
 import "./Parceiros.css";
 
 // importa as logos dos parceiros

@@ -1,4 +1,4 @@
-// src/assets/components/CardNoticia.jsx
+
 import "./CardNoticia.css";
 
 function CardNoticia({ imagem, alt, categoria, titulo, resumo }) {

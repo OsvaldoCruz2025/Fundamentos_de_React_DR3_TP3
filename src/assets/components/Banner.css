@@ -5,13 +5,11 @@
   gap: 32px;
 }
 
-/* cada linha (2 cards por linha no desktop) */
 .news__row {
   display: grid;
   grid-template-columns: 1fr;
   gap: 24px;
 }
-
 .news__item {
   background-color: #fff;
   border-radius: 8px;
@@ -19,21 +17,16 @@
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
-
-/* efeito que “aumenta” o card quando passa o mouse, igual TP2 */
 .news__item:hover {
   transform: scale(1.02);
   box-shadow: 0 8px 22px rgba(0, 0, 0, 0.15);
 }
-
-/* cabeçalho de cada bloco (título + link) */
 .news__header {
   display: flex;
   align-items: center;
   justify-content: space-between;
   margin-bottom: 12px;
 }
-
 .news__title {
   text-transform: uppercase;
   font-size: 1.1rem;
@@ -47,7 +40,6 @@
   color: #e10600;
 }
 
-/* figura / banner com imagem */
 .news__banner {
   display: block;
   text-decoration: none;
@@ -61,7 +53,6 @@
   overflow: hidden;
 }
 
-/* imagem do card */
 .news__image {
   width: 100%;
   height: 260px;
@@ -69,7 +60,7 @@
   display: block;
 }
 
-/* legenda sobre a imagem */
+
 .news__caption {
   position: absolute;
   left: 0;
@@ -102,7 +93,6 @@
   font-size: 0.85rem;
 }
 
-/* RESPONSIVIDADE: 2 colunas no desktop */
 @media (min-width: 768px) {
   .news__row {
     grid-template-columns: repeat(2, 1fr);

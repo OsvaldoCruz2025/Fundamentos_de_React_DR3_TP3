@@ -1,6 +1,8 @@
 /* ============================
    FAIXA VERMELHA DO TOPO
-===============================*/
+   (MOBILE FIRST)
+=============================== */
+
 .header--red {
   background-color: #e10600;
   color: #fff;
@@ -13,36 +15,7 @@
   padding: 0 16px;
 }
 
-.links {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-
-.links__texto {
-  color: #fff;
-  font-weight: 600;
-  font-size: 0.85rem;
-}
-
-.links__group__logos_partners img {
-  height: 22px;
-}
-
-/* social icons */
-.social-links {
-  display: flex;
-  gap: 10px;
-  list-style: none;
-}
-
-.social-links__item a,
-.social-links a {
-  color: #fff;
-  font-size: 1rem;
-}
-
-/* desktop x mobile */
+/* Por padrão (mobile) só usamos a versão mobile */
 .links--desktop {
   display: none;
 }
@@ -50,12 +23,54 @@
 .links--mobile {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  align-items: center; /* centraliza ícones + texto no mobile */
+  gap: 8px;
+}
+
+/* texto "Seja Sócio-Torcedor" */
+.links__seja_socio .links__texto {
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+/* lista de ícones */
+.social-links {
+  display: flex;
+  gap: 14px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.social-links__item a,
+.social-links a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.social-links i {
+  font-size: 1.2rem;
+}
+
+/* ====== DESKTOP (largura >= 768px) ====== */
+@media (min-width: 768px) {
+  /* mostra versão desktop e esconde mobile */
+  .links--desktop {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  .links--mobile {
+    display: none;
+  }
 }
 
 /* ============================
    LOGO (FAIXA BRANCA)
-===============================*/
+=============================== */
 
 .header-white {
   background-color: #fff;
@@ -74,12 +89,12 @@
   padding: 10px;
   width: auto;
   display: block;
-  margin: 0 auto;
+  margin: 0 auto; /* garante logo centralizada */
 }
 
 /* ============================
    MENU (FAIXA PRETA)
-===============================*/
+=============================== */
 
 .header--black {
   background-color: #000;
@@ -87,7 +102,7 @@
   padding: 10px 0;
 }
 
-/* linha que contém o botão e o menu */
+/* linha que contém o botão e o nav */
 .row-menu {
   position: relative;
   display: flex;
@@ -104,14 +119,14 @@
   cursor: pointer;
 }
 
-/* ícone hamburguer branco (3 tracinhos) */
+/* ícone hamburguer (3 tracinhos) */
 .menu__icon,
 .menu__icon::before,
 .menu__icon::after {
   display: block;
   width: 22px;
   height: 3px;
-  background-color: #fff; /* >>> AQUI deixa branco <<< */
+  background-color: #fff;
   border-radius: 2px;
   transition: all 0.2s ease;
   content: "";
@@ -131,7 +146,7 @@
   top: 6px;
 }
 
-/* quando o menu está aberto, vira um X (opcional) */
+/* quando aberto vira X */
 .menu__button--open .menu__icon {
   background-color: transparent;
 }
@@ -146,7 +161,7 @@
   transform: rotate(-45deg);
 }
 
-/* nav do menu - dropdown no mobile */
+/* nav do menu (dropdown no mobile) */
 .menu {
   position: absolute;
   top: 100%;
@@ -168,6 +183,7 @@
 .menu__list {
   list-style: none;
   padding: 0;
+  margin: 0;
 }
 
 .menu__item {
@@ -178,32 +194,15 @@
   color: #fff;
   font-size: 0.95rem;
   text-transform: uppercase;
+  text-decoration: none;
 }
 
 .menu__item--active > a {
   font-weight: bold;
 }
 
-/* ============================
-   BREAKPOINTS
-===============================*/
-
+/* ====== DESKTOP (MENU HORIZONTAL) ====== */
 @media (min-width: 768px) {
-  /* faixa vermelha: mostra versão desktop */
-  .links--desktop {
-    display: flex;
-  }
-
-  .links--mobile {
-    display: none;
-  }
-
-  /* logo continua centralizada */
-  .header-white-inner {
-    text-align: center;
-  }
-
-  /* no desktop some o botão e o menu vira horizontal */
   .menu__button {
     display: none;
   }

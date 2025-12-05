@@ -1,17 +1,17 @@
 .parceiros-grid {
   display: flex;
   flex-direction: row;
-  justify-content: center; /* centraliza tudo */
+  justify-content: center; 
   align-items: center;
   gap: 20px;
 
-  flex-wrap: nowrap; /* 🔥 NÃO DEIXA QUEBRAR LINHA */
-  overflow: hidden; /* 🔥 TIRA A BARRA DE ROLAGEM */
+  flex-wrap: nowrap;
+  overflow: hidden; 
   padding: 20px 0;
 }
 
 .parceiro-card {
-  width: 160px; /* 🔥 DIMINUÍDO de ~240px para CABER TUDO */
+  width: 160px; 
   height: 160px;
   background-color: #fff;
   border-radius: 12px;
@@ -48,7 +48,7 @@
   text-align: center;
 }
 
-/* responsividade básica */
+
 @media (max-width: 768px) {
   .parceiro-card {
     flex: 1 1 calc(50% - 12px);

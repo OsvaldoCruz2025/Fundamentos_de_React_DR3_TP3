@@ -8,7 +8,6 @@ import voleiImg from "../img/volei.webp";
 function Banner() {
   return (
     <div className="news">
-      {/* LINHA 1: FEMININO + BASQUETE */}
       <div className="news__row">
         {/* FUTEBOL FEMININO */}
         <div className="news__item">
@@ -97,7 +96,7 @@ function Banner() {
                 alt="Jogadores do São Paulo masculino"
               />
               <figcaption className="news__caption">
-                <span className="news__tag">Institucional</span>
+                <span className="news__tag">FUTEBOL MASCULINO</span>
                 <div>
                   <h3>
                     Tricolor entra na reta final de preparação para o clássico

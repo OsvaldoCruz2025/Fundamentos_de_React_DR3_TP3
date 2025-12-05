@@ -13,6 +13,7 @@ function Header() {
       {/* ===== FAIXA VERMELHA ===== */}
       <div className="header--red">
         <div className="contentr">
+          {/* desktop */}
           <div className="row links links--desktop">
             <div className="links__seja_socio">
               <a href="#" className="links__texto">
@@ -56,7 +57,7 @@ function Header() {
             </div>
           </div>
 
-          {/* versão mobile da faixa vermelha */}
+          {/* mobile */}
           <div className="row links links--mobile">
             <div className="links__third_part">
               <ul className="social-links">
@@ -67,7 +68,7 @@ function Header() {
                 </li>
                 <li>
                   <a href="#">
-                    <i className="fa-brands fa-x-twitter" />
+                    <i className="fa-brands fa-twitter" />
                   </a>
                 </li>
                 <li>
@@ -87,7 +88,7 @@ function Header() {
                 </li>
                 <li>
                   <a href="#">
-                    <i className="fa-solid fa-magnifying-glass" />
+                    <i className="fas fa-search" />
                   </a>
                 </li>
               </ul>
@@ -115,7 +116,6 @@ function Header() {
       <div className="header--black">
         <div className="container">
           <div className="row row-menu">
-            {/* botão hamburguer – à esquerda no mobile */}
             <button
               type="button"
               className={`menu__button ${
@@ -127,12 +127,10 @@ function Header() {
               <span className="menu__icon" />
             </button>
 
-            {/* menu */}
             <nav
               className={`menu ${menuAberto ? "menu--open" : "menu--close"}`}
             >
               <ul className="menu__list">
-                {/* ORDEM PEDIDA */}
                 <li className="menu__item">
                   <a href="#home" onClick={fecharMenu}>
                     Início
